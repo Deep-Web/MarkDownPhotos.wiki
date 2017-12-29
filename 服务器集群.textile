@@ -43,7 +43,7 @@ apache+tomcat；ngnix+tomcat；lvs+ngnix+tomcat；大家比较熟悉的是前两
   3、apache支持stickysession(粘性session)，即为：访问用户访问了A-tomcat，那么他的所有请求都会转发到A-tomcat，而不会到B-tomcat。[这样的负载均衡效果不好，适用于小型网站，下面说非粘性session]
   4、它们之间的架构如图1：
 
-!https://github.com/Deep-Web/MarkDownPhotos/blob/master/%E9%9B%86%E7%BE%A41.jpg!
+!https://github.com/Deep-Web/MarkDownPhotos/blob/master/%E9%9B%86%E7%BE%A42.jpg!
 
 
 问题1：只有一个web服务器，明显的单点故障。如果该apache出现问题，整个网站就会瘫痪。
@@ -58,7 +58,7 @@ apache+tomcat；ngnix+tomcat；lvs+ngnix+tomcat；大家比较熟悉的是前两
 
 4.1、使用lvs+keepalive实现集群高可用，达到更健壮的LB
 我们可以做前端使用lvs来做负载均衡，根据lvs的8种调度算法(可设置)，分发请求到对应的web服务器集群上。lvs做双机热备，通过keepalived模块能够达到故障自动转移到备份服务器，不间断提供服务，结构如图2：
-https://github.com/Deep-Web/MarkDownPhotos/blob/master/%E9%9B%86%E7%BE%A42.jpg
+!https://github.com/Deep-Web/MarkDownPhotos/blob/master/%E9%9B%86%E7%BE%A42.jpg!
 
 
 说明：据查询了解，一般在WEB端使用的负载均衡比较多的是HAProxy+keepalived+nginx；数据库mySQL集群使用Lvs+keepalived+mysql实现。因为HAProxy和nginx一样是工作在网络7层之上，并且前者弥补了nginx的一些缺点如session的保持，cookie的引导等，且它本身是个负责均衡软件，处理负载均衡上面必然优于nginx；lvs比较笨重，对于比较庞大的网络应用实施比较复杂，虽然它运行在网络4层之上，仅做分发没有流量产生，但是它不能做正则处理也不能也不能做动静分离，所以一般用lvs+keepalived或heatbeat做数据库层的负载均衡。
