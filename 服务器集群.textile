@@ -69,7 +69,7 @@ LVS、HAProxy、Nginx做负载均衡的比较
 
 4.2.2、通过memcached实现内存级session共享
 通过memcached-session-manager（msm）插件，通过tomcat上一定的配置，即可实现把session存储到memcached服务器上。注意：tomcat支持tomcat6+，并且memcached可以支持分布式内存，msm同时支持黏性session（sticky sessions）或者非黏性session（non-sticky sessions）两种模式，在memcached内存中共享的对象需要序列化。结构如图3：
-
+!https://github.com/Deep-Web/MarkDownPhotos/blob/master/%E9%9B%86%E7%BE%A43.jpg!
 
 
   通过一定的配置，可以实现故障转移(只支持对非粘性session)。如：
