@@ -43,6 +43,8 @@ apache+tomcat；ngnix+tomcat；lvs+ngnix+tomcat；大家比较熟悉的是前两
   3、apache支持stickysession(粘性session)，即为：访问用户访问了A-tomcat，那么他的所有请求都会转发到A-tomcat，而不会到B-tomcat。[这样的负载均衡效果不好，适用于小型网站，下面说非粘性session]
   4、它们之间的架构如图1：
 
+!https://github.com/Deep-Web/MarkDownPhotos/blob/master/%E9%9B%86%E7%BE%A41.jpg!
+
 
 问题1：只有一个web服务器，明显的单点故障。如果该apache出现问题，整个网站就会瘫痪。
 
