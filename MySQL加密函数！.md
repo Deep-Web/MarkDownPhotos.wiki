@@ -1,1 +1,1 @@
-看图说话：![](http://www.360doc.com/content/16/0213/15/11774662_534298444.shtml)
+看图说话：![](https://github.com/Deep-Web/MarkDownPhotos/blob/master/MySQL%E5%8A%A0%E5%AF%86%E5%87%BD%E6%95%B0.png)
