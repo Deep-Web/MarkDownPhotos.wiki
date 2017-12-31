@@ -1,0 +1,5 @@
+load这个方法是从服务器获取数据最简单的方法。除了不是全局函数，这个方法和$.get(url, data, success) 基本相同，它有一个隐含的回调函数。 当他检查到一个成功的请求(i.e. 当 textStatus是 "success" 或者 "notmodified")时，.load() 方法将返回的HTML 内容数据设置到相匹配的节点中。这就意味着大多数采用这个方法可以很简单:
+
+1
+$('#result').load('ajax/test.html');
+用get的话，需要自己在回调函数里写相关的逻辑
