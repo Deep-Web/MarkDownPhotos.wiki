@@ -1,1 +1,1 @@
-Welcome to the MarkDownPhotos wiki!
+欢迎您来到我的维基百科！
