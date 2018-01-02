@@ -19,6 +19,7 @@ import java.util.Map.Entry;
           
         //将map.entrySet()转换成list  
         List<Map.Entry<String, Long>> list = new ArrayList<Map.Entry<String, Long>>(map.entrySet());  
+          //Comparator和Comparable比较器(主要用来排序和分组)
         Collections.sort(list, new Comparator<Map.Entry<String, Long>>() {  
             //降序排序  
             @Override  
